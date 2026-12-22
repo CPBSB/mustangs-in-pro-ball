@@ -3,6 +3,18 @@
     {
       "appearances": [],
       "awards": [],
+      "date": "2026-12-21",
+      "dateLabel": "Monday, December 21, 2026",
+      "generatedAt": "2026-12-22T17:33:33.909676+00:00",
+      "highlights": [],
+      "paragraphs": [
+        "No former Mustang recorded a confirmed appearance in a completed professional game on Monday, December 21, 2026."
+      ],
+      "title": "A Quiet Night for Former Mustangs"
+    },
+    {
+      "appearances": [],
+      "awards": [],
       "date": "2026-12-20",
       "dateLabel": "Sunday, December 20, 2026",
       "generatedAt": "2026-12-21T19:49:20.729458+00:00",
@@ -3231,5 +3243,5 @@
       "title": "Alejandro Garza highlights a busy Tuesday for former Mustangs"
     }
   ],
-  "updatedAt": "2026-12-21T19:49:20.729493+00:00"
+  "updatedAt": "2026-12-22T17:33:33.909702+00:00"
 }
