@@ -668,14 +668,29 @@
       "type": "hitter"
     }
   },
-  "season": 2026,
+  "season": 2027,
   "source": "MLB Stats API season totals cross-checked against official game logs and current-team box scores; assignments resolved from transactions/game logs; MLB and MiLB positive highlight search enabled",
-  "updatedAt": "2026-12-31T21:58:45.225217+00:00",
+  "updatedAt": "2027-01-01T02:26:32.519895+00:00",
   "warnings": [
-    "Mitch Haniger (ID 571745): no 2026 professional split returned",
-    "Carson Turnquist (ID 702493): no 2026 professional split returned",
-    "Josh Volmerding (ID 835281): no 2026 professional split returned",
-    "Nick Bonn (ID 824678): no 2026 professional split returned",
-    "Chris Downs (ID 835223): no 2026 professional split returned"
+    "Brooks Lee (ID 686797): no 2027 professional split returned",
+    "Mitch Haniger (ID 571745): no 2027 professional split returned",
+    "Ryan Tayman (ID 822034): no 2027 professional split returned",
+    "Alejandro Garza (ID 835211): no 2027 professional split returned",
+    "Ryan Stafford (ID 701696): no 2027 professional split returned",
+    "Zach Daudet (ID 836055): no 2027 professional split returned",
+    "Bryan Woo (ID 693433): no 2027 professional split returned",
+    "Andrew Alvarez (ID 674841): no 2027 professional split returned",
+    "Drew Thorpe (ID 689672): no 2027 professional split returned",
+    "Carson Turnquist (ID 702493): no 2027 professional split returned",
+    "Josh Volmerding (ID 835281): no 2027 professional split returned",
+    "Nick Bonn (ID 824678): no 2027 professional split returned",
+    "Jakob Wright (ID 809915): no 2027 professional split returned",
+    "Derek True (ID 689223): no 2027 professional split returned",
+    "Bryce Warrecker (ID 695425): no 2027 professional split returned",
+    "Luke Kovach (ID 828420): no 2027 professional split returned",
+    "Steven Brooks (ID 809933): no 2027 professional split returned",
+    "Taylor Dollard (ID 693440): no 2027 professional split returned",
+    "Chris Downs (ID 835223): no 2027 professional split returned",
+    "Tanner Sagouspe (ID 701693): no 2027 professional split returned"
   ]
 }
