@@ -670,7 +670,7 @@
   },
   "season": 2027,
   "source": "MLB Stats API season totals cross-checked against official game logs and current-team box scores; assignments resolved from transactions/game logs; MLB and MiLB positive highlight search enabled",
-  "updatedAt": "2027-01-02T03:01:17.731661+00:00",
+  "updatedAt": "2027-01-02T09:59:45.499533+00:00",
   "warnings": [
     "Brooks Lee (ID 686797): no 2027 professional split returned",
     "Mitch Haniger (ID 571745): no 2027 professional split returned",
